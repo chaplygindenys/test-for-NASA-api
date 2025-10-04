@@ -1,0 +1,26 @@
+{
+  "name": "test-for-nasa-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "type": "module",
+  "scripts": {
+    "gibs": "node tests/gibs.test.mjs",
+    "cmr:ecostress": "node tests/cmr-ecostress.test.mjs",
+    "cmr:gpw": "node tests/cmr-sedac-gpw.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chaplygindenys/test-for-NASA-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chaplygindenys/test-for-NASA-api/issues"
+  },
+  "homepage": "https://github.com/chaplygindenys/test-for-NASA-api#readme"
+}
