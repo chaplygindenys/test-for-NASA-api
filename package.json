@@ -8,9 +8,14 @@
   },
   "type": "module",
   "scripts": {
+    "nasa:test": "node tests/nasa-agent-chain.test.mjs",
+    "nasa:test:limerick": "node tests/nasa-agent-chain.test.mjs --city=Limerick",
+    "nasa:test:dublin": "node tests/nasa-agent-chain.test.mjs --city=Dublin",
     "gibs": "node tests/gibs.test.mjs",
+    "gibs:night": "node tests/gibs-night.test.mjs",
     "cmr:ecostress": "node tests/cmr-ecostress.test.mjs",
-    "cmr:gpw": "node tests/cmr-sedac-gpw.test.mjs"
+    "cmr:gpw": "node tests/cmr-sedac-gpw.test.mjs",
+    "test:all": "npm run gibs && npm run gibs:night && npm run cmr:gpw && npm run cmr:ecostress"
   },
   "repository": {
     "type": "git",
